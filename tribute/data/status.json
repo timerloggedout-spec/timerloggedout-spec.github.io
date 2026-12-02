@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:48:43Z",
+  "generated_at": "2026-12-02T19:51:34Z",
   "lane": "help-wanted",
   "project": "help-wanted-with-tribute",
   "receipts": 3962,
@@ -5038,7 +5038,11 @@
       ],
       "ok": true,
       "last_ts": "2026-10-01T01:18:29Z",
-      "providers": []
+      "providers": [],
+      "repo": "arsova-mx/OpenPoker",
+      "number": 69,
+      "title": "help-wanted: stake + contribute for #67",
+      "state": "closed"
     },
     {
       "pr_url": "https://github.com/Agora-Events/agora/pull/1518",
@@ -5543,9 +5547,22 @@
       "number": 1,
       "title": "ci: add deterministic adapter policy checks",
       "state": "closed"
+    },
+    {
+      "pr_url": "https://github.com/AsAstraNeoNexus/manus-public-ui-research/pull/1",
+      "kinds": [
+        "upstream_pr"
+      ],
+      "ok": true,
+      "last_ts": "2026-08-21T06:29:15Z",
+      "providers": [],
+      "repo": "AsAstraNeoNexus/manus-public-ui-research",
+      "number": 1,
+      "title": "ci: add deterministic research policy checks",
+      "state": "closed"
     }
   ],
-  "tribute_count": 131,
+  "tribute_count": 132,
   "issues": {
     "https://github.com/vedantnimbarte/zero/issues/72": [
       {
@@ -42371,7 +42388,7 @@
   },
   "control_surface": {
     "schema_version": "help-wanted.control-surface.v2",
-    "source_sha": "884207c91591c43bc19351d28d147c02b368d30a",
+    "source_sha": "abf5024e93360b7284720b000f191d8f55755a1d",
     "source_ref": "master",
     "history_complete": false,
     "history_coverage": "lane-local-complete; repository-wide historical accountability requires sweep-accountability backfill",
@@ -42405,12 +42422,12 @@
   },
   "evolution": [
     {
-      "sha": "884207c91591c43bc19351d28d147c02b368d30a",
-      "short_sha": "884207c91591",
-      "date": "2026-12-02T19:47:18Z",
-      "author": "termux-fleet-swarm[bot]",
-      "subject": "que: feed cycle 2026-12-02T19:47Z",
-      "url": "https://github.com/timerloggedout-spec/termux-monorepo/commit/884207c91591c43bc19351d28d147c02b368d30a"
+      "sha": "abf5024e93360b7284720b000f191d8f55755a1d",
+      "short_sha": "abf5024e9336",
+      "date": "2026-12-02T19:50:05Z",
+      "author": "repo-tracking-collect",
+      "subject": "ops(tracking): refresh repo tracking surface (auto-derived)",
+      "url": "https://github.com/timerloggedout-spec/termux-monorepo/commit/abf5024e93360b7284720b000f191d8f55755a1d"
     }
   ],
   "pipeline": [

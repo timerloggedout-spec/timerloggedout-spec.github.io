@@ -6,10 +6,10 @@
  },
  "dispatches": [
   {
-   "age_min": 42480.1,
+   "age_min": 42524.6,
    "claim": null,
    "components": {
-    "age": 49.167,
+    "age": 49.218,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -18,7 +18,7 @@
    "issue": 4077,
    "nearest_wall": null,
    "rank": 9,
-   "score": 89.167,
+   "score": 89.218,
    "stall_events": [],
    "state": "escalated",
    "thresholds_min": {
@@ -33,23 +33,23 @@
    "wall_in_min": null
   },
   {
-   "age_min": 42037.6,
+   "age_min": 42082.2,
    "claim": {
     "at": "2026-11-03T12:41:03Z",
     "by": "optimizations-assurance",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/4277#issuecomment-6604037278"
    },
    "components": {
-    "age": 48.655,
+    "age": 48.706,
     "state": 0.0,
     "tier": 80.0,
-    "wall": 1705.87
+    "wall": 1706.613
    },
    "entry": "D1",
    "issue": 4277,
    "nearest_wall": "2026-11-05T07:29:00Z",
    "rank": 2,
-   "score": 1834.525,
+   "score": 1835.319,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -61,26 +61,26 @@
     "name": "FINAL"
    },
    "title": "[task] RFP-D1-7 award batch \u2014 13 verified findings, one build item",
-   "wall_in_min": -39472.2
+   "wall_in_min": -39516.8
   },
   {
-   "age_min": 41973.0,
+   "age_min": 42017.5,
    "claim": {
     "at": "2026-11-03T13:47:14Z",
     "by": "optimizations-assurance",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/4330#issuecomment-6605494475"
    },
    "components": {
-    "age": 48.58,
+    "age": 48.631,
     "state": 0.0,
     "tier": 80.0,
-    "wall": 1705.87
+    "wall": 1706.613
    },
    "entry": "D1",
    "issue": 4330,
    "nearest_wall": "2026-11-05T07:29:00Z",
    "rank": 3,
-   "score": 1834.45,
+   "score": 1835.244,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -92,13 +92,13 @@
     "name": "FINAL"
    },
    "title": "[task] RFP-D1-8 set 2 \u2014 scheduler integrity + web contract fixes (6 findings)",
-   "wall_in_min": -39472.2
+   "wall_in_min": -39516.8
   },
   {
-   "age_min": 41438.0,
+   "age_min": 41482.5,
    "claim": null,
    "components": {
-    "age": 47.961,
+    "age": 48.012,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -107,7 +107,7 @@
    "issue": 4655,
    "nearest_wall": null,
    "rank": 10,
-   "score": 87.961,
+   "score": 88.012,
    "stall_events": [
     {
      "at": "2026-11-03T23:17:11Z",
@@ -1367,23 +1367,23 @@
    "wall_in_min": null
   },
   {
-   "age_min": 39694.5,
+   "age_min": 39739.0,
    "claim": {
     "at": "2026-11-05T03:56:31Z",
     "by": "optimizations-assurance",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/4965#issuecomment-6649258195"
    },
    "components": {
-    "age": 45.943,
+    "age": 45.994,
     "state": 0.0,
     "tier": 80.0,
-    "wall": 1705.87
+    "wall": 1706.613
    },
    "entry": "D1",
    "issue": 4965,
    "nearest_wall": "2026-11-05T07:29:00Z",
    "rank": 4,
-   "score": 1831.813,
+   "score": 1832.607,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -1395,26 +1395,26 @@
     "name": "FINAL"
    },
    "title": "[task] D1 host-B endpoint contract alignment \u2014 /model retired \u2192 /health + /plan + always-receipt",
-   "wall_in_min": -39472.2
+   "wall_in_min": -39516.8
   },
   {
-   "age_min": 39694.4,
+   "age_min": 39739.0,
    "claim": {
     "at": "2026-11-05T03:52:10Z",
     "by": "speculators-build",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/4966#issuecomment-6649199894"
    },
    "components": {
-    "age": 45.943,
+    "age": 45.994,
     "state": 0.0,
     "tier": 80.0,
-    "wall": 1705.87
+    "wall": 1706.613
    },
    "entry": "D1",
    "issue": 4966,
    "nearest_wall": "2026-11-05T07:29:00Z",
    "rank": 5,
-   "score": 1831.813,
+   "score": 1832.607,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -1426,13 +1426,13 @@
     "name": "FINAL"
    },
    "title": "[task] D1 FIT SLICE (FIRED) \u2014 next_order / typed check-in in core / phase-by-session-count / A2 constants as DATA",
-   "wall_in_min": -39472.2
+   "wall_in_min": -39516.8
   },
   {
-   "age_min": 39692.4,
+   "age_min": 39737.0,
    "claim": null,
    "components": {
-    "age": 45.94,
+    "age": 45.992,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -1441,7 +1441,7 @@
    "issue": 4975,
    "nearest_wall": null,
    "rank": 11,
-   "score": 85.94,
+   "score": 85.992,
    "stall_events": [
     {
      "at": "2026-11-05T12:15:04Z",
@@ -2697,19 +2697,19 @@
    "wall_in_min": null
   },
   {
-   "age_min": 39602.7,
+   "age_min": 39647.3,
    "claim": null,
    "components": {
-    "age": 45.836,
+    "age": 45.888,
     "state": 40.0,
     "tier": 80.0,
-    "wall": 1705.87
+    "wall": 1706.613
    },
    "entry": "D1 StudySprint \u2014 0.5.2 cuts train (freeze tonight 2026-11-04 23:59 PT). Filed by the Contribution Desk under the D1 seat's decision (2026-11-04 21:17 PT): swap hand = QUE, in parallel with the endpoint deploy.",
    "issue": 5001,
    "nearest_wall": "2026-11-05T07:29:00Z",
    "rank": 1,
-   "score": 1871.706,
+   "score": 1872.501,
    "stall_events": [
     {
      "at": "2026-11-05T12:15:02Z",
@@ -3962,17 +3962,17 @@
     "name": "FINAL"
    },
    "title": "[task] D1 0.5.2 - endpoint default-host swap to hostb-live-5b9d7 (live.py + web/live.js)",
-   "wall_in_min": -39472.2
+   "wall_in_min": -39516.8
   },
   {
-   "age_min": 31969.9,
+   "age_min": 32014.5,
    "claim": {
     "at": "2026-11-10T12:18:43Z",
     "by": "optimizations-assurance",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5096#issuecomment-6767108653"
    },
    "components": {
-    "age": 37.002,
+    "age": 37.054,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -3981,7 +3981,7 @@
    "issue": 5096,
    "nearest_wall": null,
    "rank": 72,
-   "score": 37.002,
+   "score": 37.054,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -3996,14 +3996,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 31968.6,
+   "age_min": 32013.1,
    "claim": {
     "at": "2026-11-10T12:32:23Z",
     "by": "optimizations-assurance",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5103#issuecomment-6767407398"
    },
    "components": {
-    "age": 37.001,
+    "age": 37.052,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -4012,7 +4012,7 @@
    "issue": 5103,
    "nearest_wall": null,
    "rank": 73,
-   "score": 37.001,
+   "score": 37.052,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -4027,14 +4027,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 31962.0,
+   "age_min": 32006.6,
    "claim": {
     "at": "2026-11-10T12:34:53Z",
     "by": "optimizations-assurance",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5108#issuecomment-6767459046"
    },
    "components": {
-    "age": 36.993,
+    "age": 37.045,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -4043,7 +4043,7 @@
    "issue": 5108,
    "nearest_wall": null,
    "rank": 74,
-   "score": 36.993,
+   "score": 37.045,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -4058,14 +4058,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 31950.2,
+   "age_min": 31994.8,
    "claim": {
     "at": "2026-11-10T12:48:43Z",
     "by": "optimizations-assurance",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5113#issuecomment-6767743178"
    },
    "components": {
-    "age": 36.979,
+    "age": 37.031,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -4074,7 +4074,7 @@
    "issue": 5113,
    "nearest_wall": null,
    "rank": 75,
-   "score": 36.979,
+   "score": 37.031,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -4089,14 +4089,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 31938.7,
+   "age_min": 31983.3,
    "claim": {
     "at": "2026-11-10T12:56:49Z",
     "by": "optimizations-assurance",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5116#issuecomment-6767911015"
    },
    "components": {
-    "age": 36.966,
+    "age": 37.018,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -4105,7 +4105,7 @@
    "issue": 5116,
    "nearest_wall": null,
    "rank": 76,
-   "score": 36.966,
+   "score": 37.018,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -4120,23 +4120,23 @@
    "wall_in_min": null
   },
   {
-   "age_min": 31929.9,
+   "age_min": 31974.5,
    "claim": {
     "at": "2026-11-10T14:36:13Z",
     "by": "optimizations-assurance",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5124#issuecomment-6770139424"
    },
    "components": {
-    "age": 36.956,
+    "age": 37.008,
     "state": 0.0,
     "tier": 80.0,
-    "wall": 1585.87
+    "wall": 1586.613
    },
    "entry": "D3 ListingLens \u2014 L3 demo render (Clips upload leg; gate D3-CLIPS-STORAGE satisfied 2026-11-10)",
    "issue": 5124,
    "nearest_wall": "2026-11-10T07:29:00Z",
    "rank": 6,
-   "score": 1702.826,
+   "score": 1703.621,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -4148,13 +4148,13 @@
     "name": "FINAL"
    },
    "title": "[task] QUE: D3 L3 \u2014 ListingLens demo render (video-render machinery)",
-   "wall_in_min": -32272.2
+   "wall_in_min": -32316.8
   },
   {
-   "age_min": 31851.6,
+   "age_min": 31896.1,
    "claim": null,
    "components": {
-    "age": 36.865,
+    "age": 36.917,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -4163,7 +4163,7 @@
    "issue": 5129,
    "nearest_wall": null,
    "rank": 12,
-   "score": 76.865,
+   "score": 76.917,
    "stall_events": [
     {
      "at": "2026-11-10T18:10:55Z",
@@ -5419,14 +5419,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 31836.2,
+   "age_min": 31880.8,
    "claim": {
     "at": "2026-11-10T14:26:38Z",
     "by": "optimizations-assurance",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5131#issuecomment-6769896280"
    },
    "components": {
-    "age": 36.847,
+    "age": 36.899,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -5435,7 +5435,7 @@
    "issue": 5131,
    "nearest_wall": null,
    "rank": 77,
-   "score": 36.847,
+   "score": 36.899,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -5450,14 +5450,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 31831.8,
+   "age_min": 31876.4,
    "claim": {
     "at": "2026-11-10T14:29:54Z",
     "by": "optimizations-assurance",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5132#issuecomment-6769978295"
    },
    "components": {
-    "age": 36.842,
+    "age": 36.894,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -5466,7 +5466,7 @@
    "issue": 5132,
    "nearest_wall": null,
    "rank": 78,
-   "score": 36.842,
+   "score": 36.894,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -5481,10 +5481,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 31797.1,
+   "age_min": 31841.7,
    "claim": null,
    "components": {
-    "age": 36.802,
+    "age": 36.854,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -5493,7 +5493,7 @@
    "issue": 5135,
    "nearest_wall": null,
    "rank": 13,
-   "score": 76.802,
+   "score": 76.854,
    "stall_events": [
     {
      "at": "2026-11-10T18:10:50Z",
@@ -6753,10 +6753,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 31755.1,
+   "age_min": 31799.6,
    "claim": null,
    "components": {
-    "age": 36.754,
+    "age": 36.805,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -6765,7 +6765,7 @@
    "issue": 5136,
    "nearest_wall": null,
    "rank": 14,
-   "score": 76.754,
+   "score": 76.805,
    "stall_events": [
     {
      "at": "2026-11-10T18:10:48Z",
@@ -6785,23 +6785,23 @@
    "wall_in_min": null
   },
   {
-   "age_min": 31722.3,
+   "age_min": 31766.8,
    "claim": {
     "at": "2026-11-10T16:15:44Z",
     "by": "optimizations-assurance",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5137#issuecomment-6772616322"
    },
    "components": {
-    "age": 36.716,
+    "age": 36.767,
     "state": 0.0,
     "tier": 80.0,
-    "wall": 1585.87
+    "wall": 1586.613
    },
    "entry": "D3 ListingLens \u2014 L3 demo render machinery build (for QUE entry #5124)",
    "issue": 5137,
    "nearest_wall": "2026-11-10T07:29:00Z",
    "rank": 7,
-   "score": 1702.586,
+   "score": 1703.38,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -6813,17 +6813,17 @@
     "name": "FINAL"
    },
    "title": "[task] D3 video-render machinery \u2014 ListingLens demo MP4 from real run (#5124)",
-   "wall_in_min": -32272.2
+   "wall_in_min": -32316.8
   },
   {
-   "age_min": 31646.0,
+   "age_min": 31690.5,
    "claim": {
     "at": "2026-11-10T17:28:16Z",
     "by": "optimizations-assurance",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5140#issuecomment-6774349341"
    },
    "components": {
-    "age": 36.627,
+    "age": 36.679,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -6832,7 +6832,7 @@
    "issue": 5140,
    "nearest_wall": null,
    "rank": 79,
-   "score": 36.627,
+   "score": 36.679,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -6847,14 +6847,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 31645.3,
+   "age_min": 31689.8,
    "claim": {
     "at": "2026-11-10T17:29:06Z",
     "by": "optimizations-assurance",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5141#issuecomment-6774369506"
    },
    "components": {
-    "age": 36.627,
+    "age": 36.678,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -6863,7 +6863,7 @@
    "issue": 5141,
    "nearest_wall": null,
    "rank": 80,
-   "score": 36.627,
+   "score": 36.678,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -6878,14 +6878,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 31635.2,
+   "age_min": 31679.7,
    "claim": {
     "at": "2026-11-10T17:38:53Z",
     "by": "optimizations-assurance",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5142#issuecomment-6774593561"
    },
    "components": {
-    "age": 36.615,
+    "age": 36.666,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -6894,7 +6894,7 @@
    "issue": 5142,
    "nearest_wall": null,
    "rank": 81,
-   "score": 36.615,
+   "score": 36.666,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -6909,10 +6909,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 30388.5,
+   "age_min": 30433.0,
    "claim": null,
    "components": {
-    "age": 35.172,
+    "age": 35.223,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -6921,7 +6921,7 @@
    "issue": 5151,
    "nearest_wall": null,
    "rank": 82,
-   "score": 35.172,
+   "score": 35.223,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -6936,10 +6936,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 30802.0,
+   "age_min": 30846.5,
    "claim": null,
    "components": {
-    "age": 35.65,
+    "age": 35.702,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -6948,7 +6948,7 @@
    "issue": 5162,
    "nearest_wall": null,
    "rank": 15,
-   "score": 75.65,
+   "score": 75.702,
    "stall_events": [
     {
      "at": "2026-11-11T09:37:24Z",
@@ -6968,10 +6968,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 30394.4,
+   "age_min": 30438.9,
    "claim": null,
    "components": {
-    "age": 35.179,
+    "age": 35.23,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -6980,7 +6980,7 @@
    "issue": 5172,
    "nearest_wall": null,
    "rank": 16,
-   "score": 75.179,
+   "score": 75.23,
    "stall_events": [
     {
      "at": "2026-11-11T17:37:05Z",
@@ -8240,14 +8240,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 30371.5,
+   "age_min": 30416.0,
    "claim": {
     "at": "2026-11-13T03:49:19Z",
     "by": "build-seat",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5176#issuecomment-6843243575"
    },
    "components": {
-    "age": 35.152,
+    "age": 35.204,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -8256,7 +8256,7 @@
    "issue": 5176,
    "nearest_wall": null,
    "rank": 83,
-   "score": 35.152,
+   "score": 35.204,
    "stall_events": [
     {
      "at": "2026-11-11T17:37:03Z",
@@ -8278,10 +8278,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 30366.6,
+   "age_min": 30411.2,
    "claim": null,
    "components": {
-    "age": 35.147,
+    "age": 35.198,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -8290,7 +8290,7 @@
    "issue": 5177,
    "nearest_wall": null,
    "rank": 17,
-   "score": 75.147,
+   "score": 75.198,
    "stall_events": [
     {
      "at": "2026-11-11T17:37:01Z",
@@ -12134,10 +12134,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 30277.2,
+   "age_min": 30321.8,
    "claim": null,
    "components": {
-    "age": 35.043,
+    "age": 35.095,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -12146,7 +12146,7 @@
    "issue": 5183,
    "nearest_wall": null,
    "rank": 18,
-   "score": 75.043,
+   "score": 75.095,
    "stall_events": [
     {
      "at": "2026-11-11T17:36:59Z",
@@ -12170,10 +12170,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 29614.4,
+   "age_min": 29658.9,
    "claim": null,
    "components": {
-    "age": 34.276,
+    "age": 34.327,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -12182,7 +12182,7 @@
    "issue": 5195,
    "nearest_wall": null,
    "rank": 19,
-   "score": 74.276,
+   "score": 74.327,
    "stall_events": [
     {
      "at": "2026-11-12T04:17:54Z",
@@ -13446,10 +13446,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 29149.2,
+   "age_min": 29193.8,
    "claim": null,
    "components": {
-    "age": 33.738,
+    "age": 33.789,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -13458,7 +13458,7 @@
    "issue": 5219,
    "nearest_wall": null,
    "rank": 84,
-   "score": 33.738,
+   "score": 33.789,
    "stall_events": [
     {
      "at": "2026-11-12T13:09:41Z",
@@ -13478,10 +13478,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 29142.7,
+   "age_min": 29187.3,
    "claim": null,
    "components": {
-    "age": 33.73,
+    "age": 33.782,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -13490,7 +13490,7 @@
    "issue": 5220,
    "nearest_wall": null,
    "rank": 20,
-   "score": 73.73,
+   "score": 73.782,
    "stall_events": [
     {
      "at": "2026-11-12T13:09:38Z",
@@ -15782,14 +15782,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 29054.9,
+   "age_min": 29099.5,
    "claim": {
     "at": "2026-11-13T03:23:06Z",
     "by": "build-seat",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5230#issuecomment-6842837616"
    },
    "components": {
-    "age": 33.628,
+    "age": 33.68,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -15798,7 +15798,7 @@
    "issue": 5230,
    "nearest_wall": null,
    "rank": 85,
-   "score": 33.628,
+   "score": 33.68,
    "stall_events": [
     {
      "at": "2026-11-12T20:27:56Z",
@@ -15820,10 +15820,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 28971.4,
+   "age_min": 29016.0,
    "claim": null,
    "components": {
-    "age": 33.532,
+    "age": 33.583,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -15832,7 +15832,7 @@
    "issue": 5239,
    "nearest_wall": null,
    "rank": 21,
-   "score": 73.532,
+   "score": 73.583,
    "stall_events": [
     {
      "at": "2026-11-12T20:27:52Z",
@@ -19692,14 +19692,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 28893.9,
+   "age_min": 28938.5,
    "claim": {
     "at": "2026-11-13T04:05:33Z",
     "by": "build-seat",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5254#issuecomment-6843535264"
    },
    "components": {
-    "age": 33.442,
+    "age": 33.494,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -19708,7 +19708,7 @@
    "issue": 5254,
    "nearest_wall": null,
    "rank": 86,
-   "score": 33.442,
+   "score": 33.494,
    "stall_events": [
     {
      "at": "2026-11-12T20:27:50Z",
@@ -19730,10 +19730,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 28873.3,
+   "age_min": 28917.8,
    "claim": null,
    "components": {
-    "age": 33.418,
+    "age": 33.47,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -19742,7 +19742,7 @@
    "issue": 5256,
    "nearest_wall": null,
    "rank": 22,
-   "score": 73.418,
+   "score": 73.47,
    "stall_events": [
     {
      "at": "2026-11-12T20:27:47Z",
@@ -23590,10 +23590,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 28871.7,
+   "age_min": 28916.3,
    "claim": null,
    "components": {
-    "age": 33.416,
+    "age": 33.468,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -23602,7 +23602,7 @@
    "issue": 5257,
    "nearest_wall": null,
    "rank": 87,
-   "score": 33.416,
+   "score": 33.468,
    "stall_events": [
     {
      "at": "2026-11-12T20:27:46Z",
@@ -23622,10 +23622,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 28865.0,
+   "age_min": 28909.6,
    "claim": null,
    "components": {
-    "age": 33.409,
+    "age": 33.46,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -23634,7 +23634,7 @@
    "issue": 5259,
    "nearest_wall": null,
    "rank": 23,
-   "score": 73.409,
+   "score": 73.46,
    "stall_events": [
     {
      "at": "2026-11-12T20:27:43Z",
@@ -27482,10 +27482,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 28860.6,
+   "age_min": 28905.1,
    "claim": null,
    "components": {
-    "age": 33.403,
+    "age": 33.455,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -27494,7 +27494,7 @@
    "issue": 5260,
    "nearest_wall": null,
    "rank": 24,
-   "score": 73.403,
+   "score": 73.455,
    "stall_events": [
     {
      "at": "2026-11-12T20:27:41Z",
@@ -31346,14 +31346,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 28854.6,
+   "age_min": 28899.2,
    "claim": {
     "at": "2026-11-13T03:55:21Z",
     "by": "build-seat",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5261#issuecomment-6843350647"
    },
    "components": {
-    "age": 33.397,
+    "age": 33.448,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -31362,7 +31362,7 @@
    "issue": 5261,
    "nearest_wall": null,
    "rank": 88,
-   "score": 33.397,
+   "score": 33.448,
    "stall_events": [
     {
      "at": "2026-11-12T20:27:39Z",
@@ -31384,10 +31384,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 28848.3,
+   "age_min": 28892.9,
    "claim": null,
    "components": {
-    "age": 33.389,
+    "age": 33.441,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -31396,7 +31396,7 @@
    "issue": 5262,
    "nearest_wall": null,
    "rank": 25,
-   "score": 73.389,
+   "score": 73.441,
    "stall_events": [
     {
      "at": "2026-11-12T20:27:37Z",
@@ -35252,10 +35252,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 28848.4,
+   "age_min": 28892.9,
    "claim": null,
    "components": {
-    "age": 33.389,
+    "age": 33.441,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -35264,7 +35264,7 @@
    "issue": 5263,
    "nearest_wall": null,
    "rank": 26,
-   "score": 73.389,
+   "score": 73.441,
    "stall_events": [
     {
      "at": "2026-11-12T20:27:35Z",
@@ -39128,10 +39128,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 28848.4,
+   "age_min": 28892.9,
    "claim": null,
    "components": {
-    "age": 33.389,
+    "age": 33.441,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -39140,7 +39140,7 @@
    "issue": 5264,
    "nearest_wall": null,
    "rank": 27,
-   "score": 73.389,
+   "score": 73.441,
    "stall_events": [
     {
      "at": "2026-11-12T20:27:33Z",
@@ -43004,10 +43004,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 28848.0,
+   "age_min": 28892.5,
    "claim": null,
    "components": {
-    "age": 33.389,
+    "age": 33.44,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -43016,7 +43016,7 @@
    "issue": 5265,
    "nearest_wall": null,
    "rank": 28,
-   "score": 73.389,
+   "score": 73.44,
    "stall_events": [
     {
      "at": "2026-11-12T20:27:31Z",
@@ -46884,10 +46884,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 28822.2,
+   "age_min": 28866.7,
    "claim": null,
    "components": {
-    "age": 33.359,
+    "age": 33.411,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -46896,7 +46896,7 @@
    "issue": 5271,
    "nearest_wall": null,
    "rank": 29,
-   "score": 73.359,
+   "score": 73.411,
    "stall_events": [
     {
      "at": "2026-11-12T20:27:28Z",
@@ -50764,10 +50764,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 28695.0,
+   "age_min": 28739.5,
    "claim": null,
    "components": {
-    "age": 33.212,
+    "age": 33.263,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -50776,7 +50776,7 @@
    "issue": 5276,
    "nearest_wall": null,
    "rank": 89,
-   "score": 33.212,
+   "score": 33.263,
    "stall_events": [
     {
      "at": "2026-11-12T20:27:26Z",
@@ -50796,14 +50796,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 28259.8,
+   "age_min": 28304.4,
    "claim": {
     "at": "2026-11-13T03:30:05Z",
     "by": "build-seat",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5283#issuecomment-6842940508"
    },
    "components": {
-    "age": 32.708,
+    "age": 32.76,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -50812,7 +50812,7 @@
    "issue": 5283,
    "nearest_wall": null,
    "rank": 90,
-   "score": 32.708,
+   "score": 32.76,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -50827,10 +50827,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 28192.6,
+   "age_min": 28237.2,
    "claim": null,
    "components": {
-    "age": 32.63,
+    "age": 32.682,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -50839,7 +50839,7 @@
    "issue": 5285,
    "nearest_wall": null,
    "rank": 30,
-   "score": 72.63,
+   "score": 72.682,
    "stall_events": [
     {
      "at": "2026-11-18T14:02:46Z",
@@ -54707,14 +54707,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 28186.7,
+   "age_min": 28231.3,
    "claim": {
     "at": "2026-11-13T03:39:59Z",
     "by": "build-seat",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5286#issuecomment-6843087979"
    },
    "components": {
-    "age": 32.623,
+    "age": 32.675,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -54723,7 +54723,7 @@
    "issue": 5286,
    "nearest_wall": null,
    "rank": 91,
-   "score": 32.623,
+   "score": 32.675,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -54738,10 +54738,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 28104.5,
+   "age_min": 28149.0,
    "claim": null,
    "components": {
-    "age": 32.528,
+    "age": 32.58,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -54750,7 +54750,7 @@
    "issue": 5298,
    "nearest_wall": null,
    "rank": 31,
-   "score": 72.528,
+   "score": 72.58,
    "stall_events": [
     {
      "at": "2026-11-18T14:02:45Z",
@@ -54790,10 +54790,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 28086.6,
+   "age_min": 28131.1,
    "claim": null,
    "components": {
-    "age": 32.508,
+    "age": 32.559,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -54802,7 +54802,7 @@
    "issue": 5302,
    "nearest_wall": null,
    "rank": 32,
-   "score": 72.508,
+   "score": 72.559,
    "stall_events": [
     {
      "at": "2026-11-18T14:02:44Z",
@@ -58670,10 +58670,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 28060.9,
+   "age_min": 28105.5,
    "claim": null,
    "components": {
-    "age": 32.478,
+    "age": 32.53,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -58682,7 +58682,7 @@
    "issue": 5304,
    "nearest_wall": null,
    "rank": 33,
-   "score": 72.478,
+   "score": 72.53,
    "stall_events": [
     {
      "at": "2026-11-18T14:02:42Z",
@@ -62554,10 +62554,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 28056.5,
+   "age_min": 28101.1,
    "claim": null,
    "components": {
-    "age": 32.473,
+    "age": 32.524,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -62566,7 +62566,7 @@
    "issue": 5305,
    "nearest_wall": null,
    "rank": 34,
-   "score": 72.473,
+   "score": 72.524,
    "stall_events": [
     {
      "at": "2026-11-18T14:02:41Z",
@@ -66434,10 +66434,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 28055.4,
+   "age_min": 28099.9,
    "claim": null,
    "components": {
-    "age": 32.472,
+    "age": 32.523,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -66446,7 +66446,7 @@
    "issue": 5306,
    "nearest_wall": null,
    "rank": 35,
-   "score": 72.472,
+   "score": 72.523,
    "stall_events": [
     {
      "at": "2026-11-18T14:02:40Z",
@@ -66498,10 +66498,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 28046.3,
+   "age_min": 28090.9,
    "claim": null,
    "components": {
-    "age": 32.461,
+    "age": 32.513,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -66510,7 +66510,7 @@
    "issue": 5308,
    "nearest_wall": null,
    "rank": 36,
-   "score": 72.461,
+   "score": 72.513,
    "stall_events": [
     {
      "at": "2026-11-18T14:02:38Z",
@@ -70378,14 +70378,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 21639.1,
+   "age_min": 21683.6,
    "claim": {
     "at": "2026-11-18T23:55:25Z",
     "by": "main-seat-oversight",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5309#issuecomment-6995190869"
    },
    "components": {
-    "age": 25.045,
+    "age": 25.097,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -70394,7 +70394,7 @@
    "issue": 5309,
    "nearest_wall": null,
    "rank": 93,
-   "score": 25.045,
+   "score": 25.097,
    "stall_events": [
     {
      "at": "2026-11-18T09:33:11Z",
@@ -70422,10 +70422,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 28040.7,
+   "age_min": 28085.2,
    "claim": null,
    "components": {
-    "age": 32.455,
+    "age": 32.506,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -70434,7 +70434,7 @@
    "issue": 5310,
    "nearest_wall": null,
    "rank": 37,
-   "score": 72.455,
+   "score": 72.506,
    "stall_events": [
     {
      "at": "2026-11-18T14:02:37Z",
@@ -74302,14 +74302,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 27843.7,
+   "age_min": 27888.3,
    "claim": {
     "at": "2026-11-13T09:56:44Z",
     "by": "main",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5318#issuecomment-6849705238"
    },
    "components": {
-    "age": 32.227,
+    "age": 32.278,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -74318,7 +74318,7 @@
    "issue": 5318,
    "nearest_wall": null,
    "rank": 92,
-   "score": 32.227,
+   "score": 32.278,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -74333,10 +74333,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 27342.7,
+   "age_min": 27387.2,
    "claim": null,
    "components": {
-    "age": 31.647,
+    "age": 31.698,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -74345,7 +74345,7 @@
    "issue": 5333,
    "nearest_wall": null,
    "rank": 38,
-   "score": 71.647,
+   "score": 71.698,
    "stall_events": [
     {
      "at": "2026-11-18T09:33:10Z",
@@ -75625,10 +75625,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 26212.8,
+   "age_min": 26257.4,
    "claim": null,
    "components": {
-    "age": 30.339,
+    "age": 30.391,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -75637,7 +75637,7 @@
    "issue": 5334,
    "nearest_wall": null,
    "rank": 40,
-   "score": 70.339,
+   "score": 70.391,
    "stall_events": [
     {
      "at": "2026-11-18T11:36:18Z",
@@ -79517,10 +79517,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 27342.3,
+   "age_min": 27386.9,
    "claim": null,
    "components": {
-    "age": 31.646,
+    "age": 31.698,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -79529,7 +79529,7 @@
    "issue": 5366,
    "nearest_wall": null,
    "rank": 39,
-   "score": 71.646,
+   "score": 71.698,
    "stall_events": [
     {
      "at": "2026-11-18T09:33:08Z",
@@ -80809,10 +80809,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 17665.0,
+   "age_min": 17709.6,
    "claim": null,
    "components": {
-    "age": 20.446,
+    "age": 20.497,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -80821,7 +80821,7 @@
    "issue": 5454,
    "nearest_wall": null,
    "rank": 60,
-   "score": 60.446,
+   "score": 60.497,
    "stall_events": [
     {
      "at": "2026-11-20T11:22:27Z",
@@ -82101,10 +82101,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 21890.1,
+   "age_min": 21934.7,
    "claim": null,
    "components": {
-    "age": 25.336,
+    "age": 25.387,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -82113,7 +82113,7 @@
    "issue": 5548,
    "nearest_wall": null,
    "rank": 41,
-   "score": 65.336,
+   "score": 65.387,
    "stall_events": [
     {
      "at": "2026-11-18T09:33:07Z",
@@ -83397,10 +83397,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 21885.5,
+   "age_min": 21930.0,
    "claim": null,
    "components": {
-    "age": 25.33,
+    "age": 25.382,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -83409,7 +83409,7 @@
    "issue": 5549,
    "nearest_wall": null,
    "rank": 42,
-   "score": 65.33,
+   "score": 65.382,
    "stall_events": [
     {
      "at": "2026-11-18T09:33:05Z",
@@ -84693,10 +84693,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 21638.2,
+   "age_min": 21682.8,
    "claim": null,
    "components": {
-    "age": 25.044,
+    "age": 25.096,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -84705,7 +84705,7 @@
    "issue": 5552,
    "nearest_wall": null,
    "rank": 43,
-   "score": 65.044,
+   "score": 65.096,
    "stall_events": [
     {
      "at": "2026-11-18T09:33:04Z",
@@ -85993,10 +85993,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 21638.2,
+   "age_min": 21682.7,
    "claim": null,
    "components": {
-    "age": 25.044,
+    "age": 25.096,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -86005,7 +86005,7 @@
    "issue": 5554,
    "nearest_wall": null,
    "rank": 44,
-   "score": 65.044,
+   "score": 65.096,
    "stall_events": [
     {
      "at": "2026-11-18T09:33:02Z",
@@ -87293,10 +87293,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 21635.9,
+   "age_min": 21680.5,
    "claim": null,
    "components": {
-    "age": 25.042,
+    "age": 25.093,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -87305,7 +87305,7 @@
    "issue": 5556,
    "nearest_wall": null,
    "rank": 45,
-   "score": 65.042,
+   "score": 65.093,
    "stall_events": [
     {
      "at": "2026-11-18T09:32:59Z",
@@ -88593,10 +88593,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 21635.6,
+   "age_min": 21680.2,
    "claim": null,
    "components": {
-    "age": 25.041,
+    "age": 25.093,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -88605,7 +88605,7 @@
    "issue": 5557,
    "nearest_wall": null,
    "rank": 46,
-   "score": 65.041,
+   "score": 65.093,
    "stall_events": [
     {
      "at": "2026-11-18T09:32:57Z",
@@ -89893,19 +89893,19 @@
    "wall_in_min": null
   },
   {
-   "age_min": 21648.2,
+   "age_min": 21692.7,
    "claim": null,
    "components": {
-    "age": 25.056,
+    "age": 25.107,
     "state": 40.0,
     "tier": 60.0,
-    "wall": 1357.853
+    "wall": 1358.597
    },
    "entry": "D5 \u2014 AI Builder Day Hackathon - November 2026 \u00b7 host Aha! (aha.io) \u00b7 platform aha-io \u00b7 official https://www.aha.io/academy/events/ai-builder-day-hackathon-november-2026",
    "issue": 5580,
    "nearest_wall": "2026-11-19T19:30:00Z",
    "rank": 8,
-   "score": 1482.909,
+   "score": 1483.704,
    "stall_events": [
     {
      "at": "2026-11-18T14:02:35Z",
@@ -93770,13 +93770,13 @@
     "name": "FINAL"
    },
    "title": "[task] D5 build dispatch \u2014 IdeaInbox (Understudy \u00b7 Aha! AI Builder Day)",
-   "wall_in_min": -18591.2
+   "wall_in_min": -18635.8
   },
   {
-   "age_min": 21617.3,
+   "age_min": 21661.9,
    "claim": null,
    "components": {
-    "age": 25.02,
+    "age": 25.072,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -93785,7 +93785,7 @@
    "issue": 5584,
    "nearest_wall": null,
    "rank": 47,
-   "score": 65.02,
+   "score": 65.072,
    "stall_events": [
     {
      "at": "2026-11-18T09:32:56Z",
@@ -94113,10 +94113,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 21613.0,
+   "age_min": 21657.5,
    "claim": null,
    "components": {
-    "age": 25.015,
+    "age": 25.067,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -94125,7 +94125,7 @@
    "issue": 5585,
    "nearest_wall": null,
    "rank": 48,
-   "score": 65.015,
+   "score": 65.067,
    "stall_events": [
     {
      "at": "2026-11-18T09:32:54Z",
@@ -95413,10 +95413,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 21608.8,
+   "age_min": 21653.3,
    "claim": null,
    "components": {
-    "age": 25.01,
+    "age": 25.062,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -95425,7 +95425,7 @@
    "issue": 5586,
    "nearest_wall": null,
    "rank": 49,
-   "score": 65.01,
+   "score": 65.062,
    "stall_events": [
     {
      "at": "2026-11-18T09:32:53Z",
@@ -96713,14 +96713,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 21586.6,
+   "age_min": 21631.1,
    "claim": {
     "at": "2026-11-18T23:21:59Z",
     "by": "dispatch-watchdog",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5587#issuecomment-6994596643"
    },
    "components": {
-    "age": 24.984,
+    "age": 25.036,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -96729,7 +96729,7 @@
    "issue": 5587,
    "nearest_wall": null,
    "rank": 94,
-   "score": 24.984,
+   "score": 25.036,
    "stall_events": [
     {
      "at": "2026-11-18T09:32:51Z",
@@ -96757,14 +96757,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 21579.0,
+   "age_min": 21623.6,
    "claim": {
     "at": "2026-11-18T16:17:46Z",
     "by": "dispatch-watchdog",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5588#issuecomment-6984428960"
    },
    "components": {
-    "age": 24.976,
+    "age": 25.027,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -96773,7 +96773,7 @@
    "issue": 5588,
    "nearest_wall": null,
    "rank": 95,
-   "score": 24.976,
+   "score": 25.027,
    "stall_events": [
     {
      "at": "2026-11-18T09:32:50Z",
@@ -96801,14 +96801,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 21570.0,
+   "age_min": 21614.5,
    "claim": {
     "at": "2026-12-02T13:52:44Z",
     "by": "dispatch-watchdog",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5589#issuecomment-7347711320"
    },
    "components": {
-    "age": 24.965,
+    "age": 25.017,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -96817,7 +96817,7 @@
    "issue": 5589,
    "nearest_wall": null,
    "rank": 96,
-   "score": 24.965,
+   "score": 25.017,
    "stall_events": [
     {
      "at": "2026-11-18T09:32:48Z",
@@ -97217,10 +97217,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 21564.8,
+   "age_min": 21609.3,
    "claim": null,
    "components": {
-    "age": 24.959,
+    "age": 25.011,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -97229,7 +97229,7 @@
    "issue": 5590,
    "nearest_wall": null,
    "rank": 50,
-   "score": 64.959,
+   "score": 65.011,
    "stall_events": [
     {
      "at": "2026-11-18T09:32:47Z",
@@ -98517,14 +98517,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 21550.9,
+   "age_min": 21595.4,
    "claim": {
-    "at": "2026-12-02T13:07:37Z",
+    "at": "2026-12-02T17:35:50Z",
     "by": "dispatch-watchdog",
-    "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660"
+    "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993"
    },
    "components": {
-    "age": 24.943,
+    "age": 24.995,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -98533,420 +98533,426 @@
    "issue": 5591,
    "nearest_wall": null,
    "rank": 97,
-   "score": 24.943,
+   "score": 24.995,
    "stall_events": [
     {
      "at": "2026-11-18T09:32:45Z",
      "kind": "escalation",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-18T09:32:45Z",
      "kind": "stall_ceiling_breach",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-25T21:57:20Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-25T22:13:09Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-25T22:38:12Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-25T22:55:30Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-25T23:07:40Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-25T23:39:17Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-25T23:55:14Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T00:07:41Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T00:37:32Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T00:53:19Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T01:08:41Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T01:37:35Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T01:53:13Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T02:07:59Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T02:37:56Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T03:08:27Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T03:22:56Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T03:37:50Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T03:45:43Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T04:07:28Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T04:38:10Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T04:38:35Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T04:55:51Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T05:08:36Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T05:40:21Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T05:54:22Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T06:07:42Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T06:22:20Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T06:37:57Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T06:53:13Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T07:08:30Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T07:37:45Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T07:52:26Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T08:07:54Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T08:39:07Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T08:53:36Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T09:08:24Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T09:38:24Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T09:54:36Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T10:10:10Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T10:38:05Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T10:52:55Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T11:07:33Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T11:37:57Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T11:38:46Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T11:54:49Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T12:08:08Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T12:39:37Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T12:54:28Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T13:08:36Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T13:39:05Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T13:53:22Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T14:09:51Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T14:24:33Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T14:39:49Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T14:53:57Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T15:09:54Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T15:40:20Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T15:56:38Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T16:38:05Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-26T16:56:39Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-30T15:42:58Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-11-30T20:13:44Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-12-01T00:57:46Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-12-02T03:23:57Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-12-02T07:42:17Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     },
     {
      "at": "2026-12-02T12:09:37Z",
      "kind": "lease-release",
-     "resolution": "claim by dispatch-watchdog at 2026-12-02T13:07:37Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7346481660)",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
+     "resolved": true
+    },
+    {
+     "at": "2026-12-02T17:24:21Z",
+     "kind": "lease-release",
+     "resolution": "claim by dispatch-watchdog at 2026-12-02T17:35:50Z (https://github.com/timerloggedout-spec/termux-monorepo/issues/5591#issuecomment-7353524993)",
      "resolved": true
     }
    ],
@@ -98963,10 +98969,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 20575.5,
+   "age_min": 20620.0,
    "claim": null,
    "components": {
-    "age": 23.814,
+    "age": 23.866,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -98975,7 +98981,7 @@
    "issue": 5612,
    "nearest_wall": null,
    "rank": 51,
-   "score": 63.814,
+   "score": 63.866,
    "stall_events": [
     {
      "at": "2026-11-18T11:06:01Z",
@@ -100263,10 +100269,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 20575.6,
+   "age_min": 20620.1,
    "claim": null,
    "components": {
-    "age": 23.814,
+    "age": 23.866,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -100275,7 +100281,7 @@
    "issue": 5613,
    "nearest_wall": null,
    "rank": 52,
-   "score": 63.814,
+   "score": 63.866,
    "stall_events": [
     {
      "at": "2026-11-18T11:06:00Z",
@@ -101563,10 +101569,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 20568.7,
+   "age_min": 20613.3,
    "claim": null,
    "components": {
-    "age": 23.806,
+    "age": 23.858,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -101575,7 +101581,7 @@
    "issue": 5614,
    "nearest_wall": null,
    "rank": 53,
-   "score": 63.806,
+   "score": 63.858,
    "stall_events": [
     {
      "at": "2026-11-18T11:05:58Z",
@@ -102863,10 +102869,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 20433.6,
+   "age_min": 20478.2,
    "claim": null,
    "components": {
-    "age": 23.65,
+    "age": 23.702,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -102875,7 +102881,7 @@
    "issue": 5615,
    "nearest_wall": null,
    "rank": 55,
-   "score": 63.65,
+   "score": 63.702,
    "stall_events": [
     {
      "at": "2026-11-18T13:18:22Z",
@@ -104159,10 +104165,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 20446.8,
+   "age_min": 20491.3,
    "claim": null,
    "components": {
-    "age": 23.665,
+    "age": 23.717,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -104171,7 +104177,7 @@
    "issue": 5628,
    "nearest_wall": null,
    "rank": 54,
-   "score": 63.665,
+   "score": 63.717,
    "stall_events": [
     {
      "at": "2026-11-18T12:55:54Z",
@@ -105455,10 +105461,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 20380.5,
+   "age_min": 20425.0,
    "claim": null,
    "components": {
-    "age": 23.589,
+    "age": 23.64,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -105467,7 +105473,7 @@
    "issue": 5631,
    "nearest_wall": null,
    "rank": 56,
-   "score": 63.589,
+   "score": 63.64,
    "stall_events": [
     {
      "at": "2026-11-18T14:03:06Z",
@@ -106751,10 +106757,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 20377.3,
+   "age_min": 20421.8,
    "claim": null,
    "components": {
-    "age": 23.585,
+    "age": 23.636,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -106763,7 +106769,7 @@
    "issue": 5632,
    "nearest_wall": null,
    "rank": 57,
-   "score": 63.585,
+   "score": 63.636,
    "stall_events": [
     {
      "at": "2026-11-18T14:03:04Z",
@@ -108047,10 +108053,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 20375.2,
+   "age_min": 20419.7,
    "claim": null,
    "components": {
-    "age": 23.582,
+    "age": 23.634,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -108059,7 +108065,7 @@
    "issue": 5633,
    "nearest_wall": null,
    "rank": 58,
-   "score": 63.582,
+   "score": 63.634,
    "stall_events": [
     {
      "at": "2026-11-18T14:03:03Z",
@@ -108079,10 +108085,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 20363.2,
+   "age_min": 20407.7,
    "claim": null,
    "components": {
-    "age": 23.569,
+    "age": 23.62,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -108091,7 +108097,7 @@
    "issue": 5634,
    "nearest_wall": null,
    "rank": 59,
-   "score": 63.569,
+   "score": 63.62,
    "stall_events": [
     {
      "at": "2026-11-18T14:29:21Z",
@@ -109375,14 +109381,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 20192.6,
+   "age_min": 20237.1,
    "claim": {
     "at": "2026-11-18T17:06:26Z",
     "by": "dispatch-watchdog",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5639#issuecomment-6985745718"
    },
    "components": {
-    "age": 23.371,
+    "age": 23.423,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -109391,7 +109397,7 @@
    "issue": 5639,
    "nearest_wall": null,
    "rank": 98,
-   "score": 23.371,
+   "score": 23.423,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -109406,14 +109412,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 20189.8,
+   "age_min": 20234.4,
    "claim": {
     "at": "2026-11-18T17:06:26Z",
     "by": "dispatch-watchdog",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5640#issuecomment-6985747096"
    },
    "components": {
-    "age": 23.368,
+    "age": 23.419,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -109422,7 +109428,7 @@
    "issue": 5640,
    "nearest_wall": null,
    "rank": 99,
-   "score": 23.368,
+   "score": 23.419,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -109437,14 +109443,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 11523.9,
+   "age_min": 11568.4,
    "claim": {
     "at": "2026-11-24T17:37:06Z",
     "by": "dispatch-watchdog",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5641#issuecomment-7139529229"
    },
    "components": {
-    "age": 13.338,
+    "age": 13.389,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -109453,7 +109459,7 @@
    "issue": 5641,
    "nearest_wall": null,
    "rank": 101,
-   "score": 13.338,
+   "score": 13.389,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -109468,14 +109474,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 19805.9,
+   "age_min": 19850.5,
    "claim": {
     "at": "2026-11-24T17:37:06Z",
     "by": "dispatch-watchdog",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5646#issuecomment-7139527497"
    },
    "components": {
-    "age": 22.923,
+    "age": 22.975,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -109484,7 +109490,7 @@
    "issue": 5646,
    "nearest_wall": null,
    "rank": 100,
-   "score": 22.923,
+   "score": 22.975,
    "stall_events": [
     {
      "at": "2026-11-18T23:37:41Z",
@@ -109506,10 +109512,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 13260.9,
+   "age_min": 13305.4,
    "claim": null,
    "components": {
-    "age": 15.348,
+    "age": 15.4,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -109518,7 +109524,7 @@
    "issue": 5812,
    "nearest_wall": null,
    "rank": 61,
-   "score": 55.348,
+   "score": 55.4,
    "stall_events": [
     {
      "at": "2026-11-23T12:39:26Z",
@@ -109538,10 +109544,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 11522.4,
+   "age_min": 11566.9,
    "claim": null,
    "components": {
-    "age": 13.336,
+    "age": 13.388,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -109550,7 +109556,7 @@
    "issue": 5852,
    "nearest_wall": null,
    "rank": 62,
-   "score": 53.336,
+   "score": 53.388,
    "stall_events": [
     {
      "at": "2026-11-24T17:40:08Z",
@@ -110834,10 +110840,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 11522.3,
+   "age_min": 11566.8,
    "claim": null,
    "components": {
-    "age": 13.336,
+    "age": 13.387,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -110846,7 +110852,7 @@
    "issue": 5853,
    "nearest_wall": null,
    "rank": 63,
-   "score": 53.336,
+   "score": 53.387,
    "stall_events": [
     {
      "at": "2026-11-24T17:40:06Z",
@@ -112130,10 +112136,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 11449.4,
+   "age_min": 11493.9,
    "claim": null,
    "components": {
-    "age": 13.252,
+    "age": 13.303,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -112142,7 +112148,7 @@
    "issue": 5856,
    "nearest_wall": null,
    "rank": 64,
-   "score": 53.252,
+   "score": 53.303,
    "stall_events": [
     {
      "at": "2026-11-24T18:53:38Z",
@@ -112422,10 +112428,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 10257.0,
+   "age_min": 10301.5,
    "claim": null,
    "components": {
-    "age": 11.872,
+    "age": 11.923,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -112434,7 +112440,7 @@
    "issue": 5868,
    "nearest_wall": null,
    "rank": 65,
-   "score": 51.872,
+   "score": 51.923,
    "stall_events": [
     {
      "at": "2026-11-25T14:57:56Z",
@@ -113722,10 +113728,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 10136.0,
+   "age_min": 10180.6,
    "claim": null,
    "components": {
-    "age": 11.731,
+    "age": 11.783,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -113734,7 +113740,7 @@
    "issue": 5881,
    "nearest_wall": null,
    "rank": 66,
-   "score": 51.731,
+   "score": 51.783,
    "stall_events": [
     {
      "at": "2026-11-25T16:54:05Z",
@@ -113754,14 +113760,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 10133.9,
+   "age_min": 10178.5,
    "claim": {
     "at": "2026-11-25T17:38:54Z",
     "by": "dispatch-watchdog",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5882#issuecomment-7169896085"
    },
    "components": {
-    "age": 11.729,
+    "age": 11.781,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -113770,7 +113776,7 @@
    "issue": 5882,
    "nearest_wall": null,
    "rank": 102,
-   "score": 11.729,
+   "score": 11.781,
    "stall_events": [
     {
      "at": "2026-11-25T16:54:03Z",
@@ -113792,10 +113798,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 10114.1,
+   "age_min": 10158.6,
    "claim": null,
    "components": {
-    "age": 11.706,
+    "age": 11.758,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -113804,7 +113810,7 @@
    "issue": 5883,
    "nearest_wall": null,
    "rank": 67,
-   "score": 51.706,
+   "score": 51.758,
    "stall_events": [
     {
      "at": "2026-11-25T17:09:56Z",
@@ -115088,14 +115094,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 10088.4,
+   "age_min": 10132.9,
    "claim": {
     "at": "2026-11-25T17:38:54Z",
     "by": "dispatch-watchdog",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5885#issuecomment-7169897991"
    },
    "components": {
-    "age": 11.676,
+    "age": 11.728,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -115104,7 +115110,7 @@
    "issue": 5885,
    "nearest_wall": null,
    "rank": 103,
-   "score": 11.676,
+   "score": 11.728,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -115119,14 +115125,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 10086.9,
+   "age_min": 10131.4,
    "claim": {
     "at": "2026-11-25T17:38:54Z",
     "by": "dispatch-watchdog",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5886#issuecomment-7169898716"
    },
    "components": {
-    "age": 11.675,
+    "age": 11.726,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -115135,7 +115141,7 @@
    "issue": 5886,
    "nearest_wall": null,
    "rank": 104,
-   "score": 11.675,
+   "score": 11.726,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -115150,10 +115156,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 10017.2,
+   "age_min": 10061.7,
    "claim": null,
    "components": {
-    "age": 11.594,
+    "age": 11.645,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -115162,7 +115168,7 @@
    "issue": 5888,
    "nearest_wall": null,
    "rank": 68,
-   "score": 51.594,
+   "score": 51.645,
    "stall_events": [
     {
      "at": "2026-11-25T18:56:54Z",
@@ -115186,10 +115192,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 9918.9,
+   "age_min": 9963.4,
    "claim": null,
    "components": {
-    "age": 11.48,
+    "age": 11.532,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -115198,7 +115204,7 @@
    "issue": 5902,
    "nearest_wall": null,
    "rank": 69,
-   "score": 51.48,
+   "score": 51.532,
    "stall_events": [
     {
      "at": "2026-11-26T00:53:06Z",
@@ -116450,10 +116456,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 9919.1,
+   "age_min": 9963.6,
    "claim": null,
    "components": {
-    "age": 11.48,
+    "age": 11.532,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -116462,7 +116468,7 @@
    "issue": 5903,
    "nearest_wall": null,
    "rank": 70,
-   "score": 51.48,
+   "score": 51.532,
    "stall_events": [
     {
      "at": "2026-11-26T00:53:05Z",
@@ -117714,10 +117720,10 @@
    "wall_in_min": null
   },
   {
-   "age_min": 9918.8,
+   "age_min": 9963.4,
    "claim": null,
    "components": {
-    "age": 11.48,
+    "age": 11.532,
     "state": 40.0,
     "tier": 0.0,
     "wall": 0.0
@@ -117726,7 +117732,7 @@
    "issue": 5904,
    "nearest_wall": null,
    "rank": 71,
-   "score": 51.48,
+   "score": 51.532,
    "stall_events": [
     {
      "at": "2026-11-26T00:53:04Z",
@@ -118978,14 +118984,14 @@
    "wall_in_min": null
   },
   {
-   "age_min": 8636.8,
+   "age_min": 8681.4,
    "claim": {
     "at": "2026-11-26T17:56:31Z",
     "by": "dispatch-watchdog",
     "ref": "https://github.com/timerloggedout-spec/termux-monorepo/issues/5922#issuecomment-7199929552"
    },
    "components": {
-    "age": 9.996,
+    "age": 10.048,
     "state": 0.0,
     "tier": 0.0,
     "wall": 0.0
@@ -118994,7 +119000,7 @@
    "issue": 5922,
    "nearest_wall": null,
    "rank": 105,
-   "score": 9.996,
+   "score": 10.048,
    "stall_events": [],
    "state": "claimed",
    "thresholds_min": {
@@ -119009,7 +119015,7 @@
    "wall_in_min": null
   }
  ],
- "generated_at": "2026-12-02T17:21:13Z",
+ "generated_at": "2026-12-02T18:05:46Z",
  "ranking": {
   "advisory": true,
   "age_order": [
@@ -119030,9 +119036,9 @@
    5256,
    5259,
    5260,
+   5262,
    5263,
    5264,
-   5262,
    5265,
    5271,
    5285,
@@ -119256,20 +119262,20 @@
     "rank": 18
    },
    {
-    "age_rank": 20,
-    "delta": 1,
+    "age_rank": 18,
+    "delta": -1,
     "issue": 5262,
     "rank": 19
    },
    {
-    "age_rank": 18,
-    "delta": -2,
+    "age_rank": 19,
+    "delta": -1,
     "issue": 5263,
     "rank": 20
    },
    {
-    "age_rank": 19,
-    "delta": -2,
+    "age_rank": 20,
+    "delta": -1,
     "issue": 5264,
     "rank": 21
    },

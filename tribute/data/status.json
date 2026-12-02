@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T15:27:50Z",
+  "generated_at": "2026-12-02T15:33:51Z",
   "lane": "help-wanted",
   "project": "help-wanted-with-tribute",
   "receipts": 3962,
@@ -5621,14 +5621,14 @@
       "state": "closed"
     },
     {
-      "pr_url": "https://github.com/search-astute-ly/manus-public-ui-research/pull/1",
+      "pr_url": "https://github.com/Research-Astute/manus-public-ui-research/pull/1",
       "kinds": [
         "upstream_pr"
       ],
       "ok": true,
       "last_ts": "2026-08-21T06:29:15Z",
       "providers": [],
-      "repo": "search-astute-ly/manus-public-ui-research",
+      "repo": "Research-Astute/manus-public-ui-research",
       "number": 1,
       "title": "ci: add deterministic research policy checks",
       "state": "closed"
@@ -42460,7 +42460,7 @@
   },
   "control_surface": {
     "schema_version": "help-wanted.control-surface.v2",
-    "source_sha": "5627086fd438d236a2bccbc830b2155011f01295",
+    "source_sha": "4b8f79b7028b90bd90de7f85bc385e4a1f9ef187",
     "source_ref": "master",
     "history_complete": false,
     "history_coverage": "lane-local-complete; repository-wide historical accountability requires sweep-accountability backfill",
@@ -42494,12 +42494,12 @@
   },
   "evolution": [
     {
-      "sha": "5627086fd438d236a2bccbc830b2155011f01295",
-      "short_sha": "5627086fd438",
-      "date": "2026-12-02T15:20:43Z",
-      "author": "repo-tracking-collect",
-      "subject": "ops(tracking): refresh repo tracking surface (auto-derived)",
-      "url": "https://github.com/timerloggedout-spec/termux-monorepo/commit/5627086fd438d236a2bccbc830b2155011f01295"
+      "sha": "4b8f79b7028b90bd90de7f85bc385e4a1f9ef187",
+      "short_sha": "4b8f79b7028b",
+      "date": "2026-12-02T15:23:18Z",
+      "author": "quota-usage-series-refresh",
+      "subject": "ops(quota): refresh usage-series pack + swarm feed + mirrors (auto-derived)",
+      "url": "https://github.com/timerloggedout-spec/termux-monorepo/commit/4b8f79b7028b90bd90de7f85bc385e4a1f9ef187"
     }
   ],
   "pipeline": [

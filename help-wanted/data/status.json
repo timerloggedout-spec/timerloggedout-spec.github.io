@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:20:27Z",
+  "generated_at": "2026-12-02T19:22:33Z",
   "lane": "help-wanted",
   "project": "help-wanted-with-tribute",
   "receipts": 3962,
@@ -5038,11 +5038,7 @@
       ],
       "ok": true,
       "last_ts": "2026-10-01T01:18:29Z",
-      "providers": [],
-      "repo": "arsova-mx/OpenPoker",
-      "number": 69,
-      "title": "help-wanted: stake + contribute for #67",
-      "state": "closed"
+      "providers": []
     },
     {
       "pr_url": "https://github.com/Agora-Events/agora/pull/1518",
@@ -5547,22 +5543,9 @@
       "number": 1,
       "title": "ci: add deterministic adapter policy checks",
       "state": "closed"
-    },
-    {
-      "pr_url": "https://github.com/AsAstraNeoNexus/manus-public-ui-research/pull/1",
-      "kinds": [
-        "upstream_pr"
-      ],
-      "ok": true,
-      "last_ts": "2026-08-21T06:29:15Z",
-      "providers": [],
-      "repo": "AsAstraNeoNexus/manus-public-ui-research",
-      "number": 1,
-      "title": "ci: add deterministic research policy checks",
-      "state": "closed"
     }
   ],
-  "tribute_count": 132,
+  "tribute_count": 131,
   "issues": {
     "https://github.com/vedantnimbarte/zero/issues/72": [
       {
@@ -42388,7 +42371,7 @@
   },
   "control_surface": {
     "schema_version": "help-wanted.control-surface.v2",
-    "source_sha": "fa62bea8ef23af4c873e236b091d72f47bfa2f7a",
+    "source_sha": "d9dab4d3015c72c3ffa128abf82877b72d90502f",
     "source_ref": "master",
     "history_complete": false,
     "history_coverage": "lane-local-complete; repository-wide historical accountability requires sweep-accountability backfill",
@@ -42422,12 +42405,12 @@
   },
   "evolution": [
     {
-      "sha": "fa62bea8ef23af4c873e236b091d72f47bfa2f7a",
-      "short_sha": "fa62bea8ef23",
-      "date": "2026-12-02T19:16:41Z",
-      "author": "quota-usage-series-refresh",
-      "subject": "ops(quota): refresh usage-series pack + swarm feed + mirrors (auto-derived)",
-      "url": "https://github.com/timerloggedout-spec/termux-monorepo/commit/fa62bea8ef23af4c873e236b091d72f47bfa2f7a"
+      "sha": "d9dab4d3015c72c3ffa128abf82877b72d90502f",
+      "short_sha": "d9dab4d3015c",
+      "date": "2026-12-02T19:19:07Z",
+      "author": "termux-fleet-swarm[bot]",
+      "subject": "que: feed cycle 2026-12-02T19:19Z",
+      "url": "https://github.com/timerloggedout-spec/termux-monorepo/commit/d9dab4d3015c72c3ffa128abf82877b72d90502f"
     }
   ],
   "pipeline": [

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flywheel Comms — Live Feed</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 960px; padding: 0 1rem; color: #1a1a1a; }
+  h1 { font-size: 1.5rem; margin-bottom: 0.25rem; }
+  .meta { color: #555; font-size: 0.9rem; margin-bottom: 1.5rem; }
+  table { border-collapse: collapse; width: 100%; margin-bottom: 2rem; }
+  th, td { border: 1px solid #ddd; padding: 0.4rem 0.6rem; text-align: left; font-size: 0.9rem; vertical-align: top; }
+  th { background: #f4f4f4; }
+  .status-established { color: #0a7d2c; font-weight: 600; }
+  .status-retired { color: #999; }
+  .chan { margin-bottom: 1.25rem; }
+  .chan h3 { margin: 0 0 0.3rem; font-size: 1rem; }
+  .line { font-size: 0.85rem; border-left: 3px solid #e0e0e0; padding: 0.2rem 0.6rem; margin: 0.25rem 0; }
+  .line .ts { color: #777; }
+  .peers span { display: inline-block; background: #eef; border-radius: 1rem; padding: 0.1rem 0.6rem; margin: 0.15rem; font-size: 0.85rem; }
+  .err { color: #b00; }
+</style>
+</head>
+<body>
+<h1>⊢ Flywheel Comms — Live Feed</h1>
+<div class="meta">Registry + channel activity for the termux-monorepo fleet flywheel.
+Feed generated <span id="generated-at">…</span> · registry updated <span id="registry-updated">…</span> ·
+regenerated on push + every 6h (QUE #6006). Label-only routes — no private contact data.</div>
+
+<h2>Channels</h2>
+<table id="channels"><thead><tr><th>ID</th><th>Name</th><th>Status</th><th>Owner</th><th>Participants</th><th>Store</th></tr></thead><tbody></tbody></table>
+
+<h2>Latest activity</h2>
+<div id="activity"></div>
+
+<h2>Peers</h2>
+<div class="peers" id="peers"></div>
+
+<script>
+const FEED_URLS = [
+  "https://raw.githubusercontent.com/timerloggedout-spec/termux-monorepo/master/docs/ops/flywheel-comms/feed.json",
+  "./feed.json"
+];
+async function loadFeed() {
+  for (const url of FEED_URLS) {
+    try { const r = await fetch(url, {cache: "no-store"}); if (r.ok) return await r.json(); } catch (e) {}
+  }
+  throw new Error("feed unreachable");
+}
+function esc(s) { const d = document.createElement("div"); d.textContent = s == null ? "" : String(s); return d.innerHTML; }
+loadFeed().then(feed => {
+  document.getElementById("generated-at").textContent = feed.generated_at;
+  document.getElementById("registry-updated").textContent = feed.registry_updated || "—";
+  const tbody = document.querySelector("#channels tbody");
+  for (const c of feed.channels) {
+    const tr = document.createElement("tr");
+    tr.innerHTML = "<td>" + esc(c.id) + "</td><td>" + esc(c.name) + "</td>" +
+      "<td class='status-" + esc(c.status) + "'>" + esc(c.status) + "</td><td>" + esc(c.owner) + "</td>" +
+      "<td>" + (c.participants || []).map(esc).join(", ") + "</td>" +
+      "<td>" + esc(c.store_repo) + " · " + esc(c.path) + "</td>";
+    tbody.appendChild(tr);
+  }
+  const act = document.getElementById("activity");
+  for (const c of feed.channels) {
+    if (!c.latest || !c.latest.length) continue;
+    const div = document.createElement("div"); div.className = "chan";
+    let html = "<h3>" + esc(c.id) + " · " + esc(c.name) + "</h3>";
+    for (const line of c.latest) {
+      html += "<div class='line'><span class='ts'>" + esc(line.ts || "") + "</span> <b>" +
+        esc(line.from || "") + "</b> " + esc(line.body || line.raw || "") + "</div>";
+    }
+    div.innerHTML = html; act.appendChild(div);
+  }
+  document.getElementById("peers").innerHTML = (feed.peers || []).map(p => "<span>" + esc(p) + "</span>").join("");
+}).catch(e => {
+  document.getElementById("generated-at").innerHTML = "<span class='err'>feed failed to load</span>";
+});
+</script>
+</body>
+</html>

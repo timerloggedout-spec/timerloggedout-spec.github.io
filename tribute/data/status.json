@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:57:54Z",
+  "generated_at": "2026-12-04T13:00:09Z",
   "lane": "help-wanted",
   "project": "help-wanted-with-tribute",
   "receipts": 3962,
@@ -4619,19 +4619,6 @@
       "state": "closed"
     },
     {
-      "pr_url": "https://github.com/yakew7/Fair-Code/pull/940",
-      "kinds": [
-        "upstream_pr"
-      ],
-      "ok": true,
-      "last_ts": "2026-10-12T19:00:11Z",
-      "providers": [],
-      "repo": "yakew7/Fair-Code",
-      "number": 940,
-      "title": "help-wanted: stake + contribute for #934",
-      "state": "closed"
-    },
-    {
       "pr_url": "https://github.com/Tanishq964/trail-kit./pull/6",
       "kinds": [
         "followup_skip_cooldown",
@@ -5634,7 +5621,7 @@
       "state": "closed"
     }
   ],
-  "tribute_count": 132,
+  "tribute_count": 131,
   "issues": {
     "https://github.com/vedantnimbarte/zero/issues/72": [
       {
@@ -42460,7 +42447,7 @@
   },
   "control_surface": {
     "schema_version": "help-wanted.control-surface.v2",
-    "source_sha": "302ffdedb6cafda2c6adb5ef6b69732941117c85",
+    "source_sha": "65a0d0068a0a3e8ba14a1ccc53c4703a807793db",
     "source_ref": "master",
     "history_complete": false,
     "history_coverage": "lane-local-complete; repository-wide historical accountability requires sweep-accountability backfill",
@@ -42494,12 +42481,12 @@
   },
   "evolution": [
     {
-      "sha": "302ffdedb6cafda2c6adb5ef6b69732941117c85",
-      "short_sha": "302ffdedb6ca",
-      "date": "2026-12-04T12:57:00Z",
-      "author": "repo-tracking-collect",
-      "subject": "ops(tracking): refresh repo tracking surface (auto-derived)",
-      "url": "https://github.com/timerloggedout-spec/termux-monorepo/commit/302ffdedb6cafda2c6adb5ef6b69732941117c85"
+      "sha": "65a0d0068a0a3e8ba14a1ccc53c4703a807793db",
+      "short_sha": "65a0d0068a0a",
+      "date": "2026-12-04T12:57:59Z",
+      "author": "quota-usage-series-refresh",
+      "subject": "ops(quota): refresh usage-series pack + swarm feed + mirrors (auto-derived)",
+      "url": "https://github.com/timerloggedout-spec/termux-monorepo/commit/65a0d0068a0a3e8ba14a1ccc53c4703a807793db"
     }
   ],
   "pipeline": [

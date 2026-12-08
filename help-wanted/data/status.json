@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:27:45Z",
+  "generated_at": "2026-12-08T16:30:10Z",
   "lane": "help-wanted",
   "project": "help-wanted-with-tribute",
   "receipts": 3962,
@@ -3377,11 +3377,7 @@
       ],
       "ok": true,
       "last_ts": "2026-10-22T17:09:28Z",
-      "providers": [],
-      "repo": "AmpedWasTaken/SML",
-      "number": 18,
-      "title": "help-wanted: stake + contribute for #17",
-      "state": "closed"
+      "providers": []
     },
     {
       "pr_url": "https://github.com/vedantnimbarte/zero/pull/81",
@@ -42447,7 +42443,7 @@
   },
   "control_surface": {
     "schema_version": "help-wanted.control-surface.v2",
-    "source_sha": "698d6a6cabf658008f9bba447c9bbde3203b5601",
+    "source_sha": "53c23a77174fe2c790f6ed94201a678c7e8b5a20",
     "source_ref": "master",
     "history_complete": false,
     "history_coverage": "lane-local-complete; repository-wide historical accountability requires sweep-accountability backfill",
@@ -42481,12 +42477,12 @@
   },
   "evolution": [
     {
-      "sha": "698d6a6cabf658008f9bba447c9bbde3203b5601",
-      "short_sha": "698d6a6cabf6",
-      "date": "2026-12-08T16:25:01Z",
-      "author": "termux-fleet-swarm[bot]",
-      "subject": "que: feed cycle 2026-12-08T16:25Z",
-      "url": "https://github.com/timerloggedout-spec/termux-monorepo/commit/698d6a6cabf658008f9bba447c9bbde3203b5601"
+      "sha": "53c23a77174fe2c790f6ed94201a678c7e8b5a20",
+      "short_sha": "53c23a77174f",
+      "date": "2026-12-08T16:27:10Z",
+      "author": "quota-usage-series-refresh",
+      "subject": "ops(quota): refresh usage-series pack + swarm feed + mirrors (auto-derived)",
+      "url": "https://github.com/timerloggedout-spec/termux-monorepo/commit/53c23a77174fe2c790f6ed94201a678c7e8b5a20"
     }
   ],
   "pipeline": [

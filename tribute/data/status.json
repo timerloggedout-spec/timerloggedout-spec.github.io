@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:30:10Z",
+  "generated_at": "2026-12-08T16:31:14Z",
   "lane": "help-wanted",
   "project": "help-wanted-with-tribute",
   "receipts": 3962,
@@ -3377,7 +3377,11 @@
       ],
       "ok": true,
       "last_ts": "2026-10-22T17:09:28Z",
-      "providers": []
+      "providers": [],
+      "repo": "AmpedWasTaken/SML",
+      "number": 18,
+      "title": "help-wanted: stake + contribute for #17",
+      "state": "closed"
     },
     {
       "pr_url": "https://github.com/vedantnimbarte/zero/pull/81",
@@ -42443,7 +42447,7 @@
   },
   "control_surface": {
     "schema_version": "help-wanted.control-surface.v2",
-    "source_sha": "53c23a77174fe2c790f6ed94201a678c7e8b5a20",
+    "source_sha": "47c88b4e5143555288cf6ca560c759d0ce155247",
     "source_ref": "master",
     "history_complete": false,
     "history_coverage": "lane-local-complete; repository-wide historical accountability requires sweep-accountability backfill",
@@ -42477,12 +42481,12 @@
   },
   "evolution": [
     {
-      "sha": "53c23a77174fe2c790f6ed94201a678c7e8b5a20",
-      "short_sha": "53c23a77174f",
-      "date": "2026-12-08T16:27:10Z",
+      "sha": "47c88b4e5143555288cf6ca560c759d0ce155247",
+      "short_sha": "47c88b4e5143",
+      "date": "2026-12-08T16:28:46Z",
       "author": "quota-usage-series-refresh",
       "subject": "ops(quota): refresh usage-series pack + swarm feed + mirrors (auto-derived)",
-      "url": "https://github.com/timerloggedout-spec/termux-monorepo/commit/53c23a77174fe2c790f6ed94201a678c7e8b5a20"
+      "url": "https://github.com/timerloggedout-spec/termux-monorepo/commit/47c88b4e5143555288cf6ca560c759d0ce155247"
     }
   ],
   "pipeline": [

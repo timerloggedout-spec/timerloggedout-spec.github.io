@@ -1,47 +1,12 @@
 {
  "schema": "traffic-feed/1",
- "generated_at": "2026-12-02T07:04:52Z",
+ "generated_at": "2026-12-08T21:32:56Z",
  "source": "github-traffic-api: timerloggedout-spec/timerloggedout-spec.github.io",
  "window_days": 14,
  "views": {
-  "count": 3,
-  "uniques": 3,
+  "count": 13,
+  "uniques": 7,
   "per_day": [
-   {
-    "day": "2026-11-17",
-    "count": 0,
-    "uniques": 0
-   },
-   {
-    "day": "2026-11-18",
-    "count": 0,
-    "uniques": 0
-   },
-   {
-    "day": "2026-11-19",
-    "count": 0,
-    "uniques": 0
-   },
-   {
-    "day": "2026-11-20",
-    "count": 0,
-    "uniques": 0
-   },
-   {
-    "day": "2026-11-21",
-    "count": 0,
-    "uniques": 0
-   },
-   {
-    "day": "2026-11-22",
-    "count": 0,
-    "uniques": 0
-   },
-   {
-    "day": "2026-11-23",
-    "count": 1,
-    "uniques": 1
-   },
    {
     "day": "2026-11-24",
     "count": 0,
@@ -76,14 +41,61 @@
     "day": "2026-11-30",
     "count": 1,
     "uniques": 1
+   },
+   {
+    "day": "2026-12-01",
+    "count": 2,
+    "uniques": 1
+   },
+   {
+    "day": "2026-12-02",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "day": "2026-12-03",
+    "count": 5,
+    "uniques": 4
+   },
+   {
+    "day": "2026-12-04",
+    "count": 1,
+    "uniques": 1
+   },
+   {
+    "day": "2026-12-05",
+    "count": 0,
+    "uniques": 0
+   },
+   {
+    "day": "2026-12-06",
+    "count": 0,
+    "uniques": 0
+   },
+   {
+    "day": "2026-12-07",
+    "count": 2,
+    "uniques": 1
    }
   ]
  },
- "referrers": [],
+ "referrers": [
+  {
+   "referrer": "github.com",
+   "count": 2,
+   "uniques": 1
+  }
+ ],
  "paths": [
   {
-   "path": "/timerloggedout-spec/timerloggedout-spec.github.io/commit/25f56f63dce6a4514dd976080dceac3c5b6bdd18",
-   "title": "/commit/25f56f63dce6a4514dd976080dceac3c5b6bdd18",
+   "path": "/timerloggedout-spec/timerloggedout-spec.github.io",
+   "title": "Overview",
+   "count": 3,
+   "uniques": 2
+  },
+  {
+   "path": "/timerloggedout-spec/timerloggedout-spec.github.io/commit/3cab5e80dd2c7bfb00c15e03fc66e6b389cd7c64",
+   "title": "/commit/3cab5e80dd2c7bfb00c15e03fc66e6b389cd7c64",
    "count": 1,
    "uniques": 1
   },
@@ -94,8 +106,44 @@
    "uniques": 1
   },
   {
+   "path": "/timerloggedout-spec/timerloggedout-spec.github.io/commit/f8fd2b11619311b0e5dab64ce268d174ab13c27d",
+   "title": "/commit/f8fd2b11619311b0e5dab64ce268d174ab13c27d",
+   "count": 1,
+   "uniques": 1
+  },
+  {
    "path": "/timerloggedout-spec/timerloggedout-spec.github.io/pull/33",
    "title": "/pull/33",
+   "count": 1,
+   "uniques": 1
+  },
+  {
+   "path": "/timerloggedout-spec/timerloggedout-spec.github.io/pull/35",
+   "title": "/pull/35",
+   "count": 1,
+   "uniques": 1
+  },
+  {
+   "path": "/timerloggedout-spec/timerloggedout-spec.github.io/pull/39",
+   "title": "/pull/39",
+   "count": 1,
+   "uniques": 1
+  },
+  {
+   "path": "/timerloggedout-spec/timerloggedout-spec.github.io/pull/42",
+   "title": "/pull/42",
+   "count": 1,
+   "uniques": 1
+  },
+  {
+   "path": "/timerloggedout-spec/timerloggedout-spec.github.io/pull/45",
+   "title": "/pull/45",
+   "count": 1,
+   "uniques": 1
+  },
+  {
+   "path": "/timerloggedout-spec/timerloggedout-spec.github.io/pull/51",
+   "title": "/pull/51",
    "count": 1,
    "uniques": 1
   }

@@ -15,7 +15,8 @@
   .status-retired { color: #999; }
   .chan { margin-bottom: 1.25rem; }
   .chan h3 { margin: 0 0 0.3rem; font-size: 1rem; }
-  .line { font-size: 0.85rem; border-left: 3px solid #e0e0e0; padding: 0.2rem 0.6rem; margin: 0.25rem 0; }
+  .line { font-size: 0.85rem; border-left: 3px solid #e0e0e0; padding: 0.2rem 0.6rem; margin: 0.25rem 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .line .event { font-weight: 600; }
   .line .ts { color: #777; }
   .peers span { display: inline-block; background: #eef; border-radius: 1rem; padding: 0.1rem 0.6rem; margin: 0.15rem; font-size: 0.85rem; }
   .err { color: #b00; }
@@ -36,6 +37,7 @@ regenerated on push + every 6h (QUE #6006). Label-only routes — no private con
 <h2>Peers</h2>
 <div class="peers" id="peers"></div>
 
+<script src="./renderer.js"></script>
 <script>
 const FEED_URLS = [
   "https://raw.githubusercontent.com/timerloggedout-spec/termux-monorepo/master/docs/ops/flywheel-comms/feed.json",
@@ -66,8 +68,7 @@ loadFeed().then(feed => {
     const div = document.createElement("div"); div.className = "chan";
     let html = "<h3>" + esc(c.id) + " · " + esc(c.name) + "</h3>";
     for (const line of c.latest) {
-      html += "<div class='line'><span class='ts'>" + esc(line.ts || "") + "</span> <b>" +
-        esc(line.from || "") + "</b> " + esc(line.body || line.raw || "") + "</div>";
+      html += FlywheelRenderer.renderActivityLine(line);
     }
     div.innerHTML = html; act.appendChild(div);
   }

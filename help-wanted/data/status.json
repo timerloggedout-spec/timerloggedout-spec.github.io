@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:45:02Z",
+  "generated_at": "2026-12-12T11:46:45Z",
   "lane": "help-wanted",
   "project": "help-wanted-with-tribute",
   "receipts": 3962,
@@ -42434,7 +42434,7 @@
   },
   "control_surface": {
     "schema_version": "help-wanted.control-surface.v2",
-    "source_sha": "80864d3ec56f7659dd561acca0bae71841305f47",
+    "source_sha": "ce129e9e8e139495d86debd725e9d115e1867bec",
     "source_ref": "master",
     "history_complete": false,
     "history_coverage": "lane-local-complete; repository-wide historical accountability requires sweep-accountability backfill",
@@ -42468,12 +42468,12 @@
   },
   "evolution": [
     {
-      "sha": "80864d3ec56f7659dd561acca0bae71841305f47",
-      "short_sha": "80864d3ec56f",
-      "date": "2026-12-12T11:43:08Z",
-      "author": "quota-usage-series-refresh",
-      "subject": "ops(quota): refresh usage-series pack + swarm feed + mirrors (auto-derived)",
-      "url": "https://github.com/timerloggedout-spec/termux-monorepo/commit/80864d3ec56f7659dd561acca0bae71841305f47"
+      "sha": "ce129e9e8e139495d86debd725e9d115e1867bec",
+      "short_sha": "ce129e9e8e13",
+      "date": "2026-12-12T11:45:45Z",
+      "author": "repo-tracking-collect",
+      "subject": "ops(tracking): refresh repo tracking surface (auto-derived)",
+      "url": "https://github.com/timerloggedout-spec/termux-monorepo/commit/ce129e9e8e139495d86debd725e9d115e1867bec"
     }
   ],
   "pipeline": [

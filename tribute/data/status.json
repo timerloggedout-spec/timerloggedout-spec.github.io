@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:54:24Z",
+  "generated_at": "2026-12-13T03:55:22Z",
   "lane": "help-wanted",
   "project": "help-wanted-with-tribute",
   "receipts": 3962,
@@ -42434,7 +42434,7 @@
   },
   "control_surface": {
     "schema_version": "help-wanted.control-surface.v2",
-    "source_sha": "cb14ee25f98db05c7ec4b19581a4bf01b6db81da",
+    "source_sha": "fabb5d7f5974dcd697649fd25a5b745c6e812a89",
     "source_ref": "master",
     "history_complete": false,
     "history_coverage": "lane-local-complete; repository-wide historical accountability requires sweep-accountability backfill",
@@ -42468,12 +42468,12 @@
   },
   "evolution": [
     {
-      "sha": "cb14ee25f98db05c7ec4b19581a4bf01b6db81da",
-      "short_sha": "cb14ee25f98d",
-      "date": "2026-12-13T03:51:12Z",
-      "author": "repo-tracking-collect",
-      "subject": "ops(tracking): refresh repo tracking surface (auto-derived)",
-      "url": "https://github.com/timerloggedout-spec/termux-monorepo/commit/cb14ee25f98db05c7ec4b19581a4bf01b6db81da"
+      "sha": "fabb5d7f5974dcd697649fd25a5b745c6e812a89",
+      "short_sha": "fabb5d7f5974",
+      "date": "2026-12-13T03:51:48Z",
+      "author": "quota-usage-series-refresh",
+      "subject": "ops(quota): refresh usage-series pack + swarm feed + mirrors (auto-derived)",
+      "url": "https://github.com/timerloggedout-spec/termux-monorepo/commit/fabb5d7f5974dcd697649fd25a5b745c6e812a89"
     }
   ],
   "pipeline": [

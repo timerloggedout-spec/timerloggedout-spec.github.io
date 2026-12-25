@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:53:52Z",
+  "generated_at": "2026-12-25T22:56:44Z",
   "lane": "help-wanted",
   "project": "help-wanted-with-tribute",
   "receipts": 3962,
@@ -42425,7 +42425,7 @@
   },
   "control_surface": {
     "schema_version": "help-wanted.control-surface.v2",
-    "source_sha": "43df71c942c0e08c102aacade5e4861c6a3539ed",
+    "source_sha": "c85e6b2eebd105b00320ff4520bf270333bb6dc2",
     "source_ref": "master",
     "history_complete": false,
     "history_coverage": "lane-local-complete; repository-wide historical accountability requires sweep-accountability backfill",
@@ -42459,12 +42459,12 @@
   },
   "evolution": [
     {
-      "sha": "43df71c942c0e08c102aacade5e4861c6a3539ed",
-      "short_sha": "43df71c942c0",
-      "date": "2026-12-25T22:51:49Z",
-      "author": "quota-usage-series-refresh",
-      "subject": "ops(quota): refresh usage-series pack + swarm feed + mirrors (auto-derived)",
-      "url": "https://github.com/timerloggedout-spec/termux-monorepo/commit/43df71c942c0e08c102aacade5e4861c6a3539ed"
+      "sha": "c85e6b2eebd105b00320ff4520bf270333bb6dc2",
+      "short_sha": "c85e6b2eebd1",
+      "date": "2026-12-25T22:52:23Z",
+      "author": "termux-fleet-swarm[bot]",
+      "subject": "que: feed cycle 2026-12-25T22:52Z",
+      "url": "https://github.com/timerloggedout-spec/termux-monorepo/commit/c85e6b2eebd105b00320ff4520bf270333bb6dc2"
     }
   ],
   "pipeline": [
